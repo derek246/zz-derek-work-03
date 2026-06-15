@@ -1,6 +1,6 @@
 # py-workflow-system — Agent Guide
 
-## Project overview
+## Project overview 
 
 `py-workflow-system` is a **vibe coding lesson starter project**. Users clone this repo and use it as a foundation to build their own workflow system. It's intentionally minimal — the scaffold provides the wiring (Docker Compose, service structure, database config) so learners can jump straight into building features without spending a session on boilerplate.
 
@@ -209,3 +209,5 @@ This is an **empty starter project** — there is no domain language yet. As the
 ## Issue tracker
 
 This repo uses the **local markdown** convention: issues live as files under `.scratch/<feature-slug>/`. See `.agents/skills/setup-matt-pocock-skills/issue-tracker-local.md` for details.
+
+# IGNORE THIS LINE, IT IS MEANINGLESS
